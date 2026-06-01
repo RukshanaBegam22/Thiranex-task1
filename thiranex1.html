@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RukshanaBegam S | Web Developer Portfolio</title>
+
+<meta name="description" content="Professional portfolio showcasing projects, skills, experience, and contact information.">
+<meta name="keywords" content="portfolio, web developer, frontend developer, HTML, CSS, JavaScript">
+<meta name="author" content="Your Name">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f172a">
+
+<style>
+:root{
+    --primary:#2563eb;
+    --dark:#0f172a;
+    --light:#f8fafc;
+    --text:#334155;
+    --card:#ffffff;
+    --border:#e2e8f0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.7;
+    background:var(--light);
+    color:var(--text);
+}
+
+/* Skip Link */
+.skip-link{
+    position:absolute;
+    top:-50px;
+    left:10px;
+    background:#000;
+    color:#fff;
+    padding:10px;
+    text-decoration:none;
+    z-index:1000;
+}
+
+.skip-link:focus{
+    top:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* Header */
+header{
+    background:var(--dark);
+    color:#fff;
+    padding:20px 0;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.header-flex{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:8px;
+    border-radius:5px;
+}
+
+nav a:hover,
+nav a:focus{
+    background:rgba(255,255,255,0.15);
+    outline:none;
+}
+
+/* Hero */
+.hero{
+    min-height:80vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#2563eb,#1e293b);
+    color:white;
+}
+
+.hero-content{
+    width:100%;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 24px;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.btn:hover,
+.btn:focus{
+    background:#e2e8f0;
+}
+
+/* Sections */
+section{
+    padding:80px 0;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:var(--dark);
+}
+
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:var(--card);
+    border:1px solid var(--border);
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+/* Skills */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+}
+
+.skill{
+    background:#dbeafe;
+    color:#1e40af;
+    padding:10px 16px;
+    border-radius:25px;
+    font-weight:bold;
+}
+
+/* Contact Form */
+form{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    border:1px solid var(--border);
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #cbd5e1;
+    border-radius:8px;
+}
+
+input:focus,
+textarea:focus,
+button:focus{
+    outline:3px solid #2563eb;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* Footer */
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .header-flex{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+<header role="banner">
+    <div class="container header-flex">
+
+        <div class="logo" aria-label="Portfolio Logo">
+            Your Portfolio
+        </div>
+
+        <nav aria-label="Primary Navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<main id="main-content">
+
+    <!-- HERO -->
+    <section id="home" class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-content">
+
+            <h1 id="hero-heading">
+                Hi, I'm RukshanaBegam S
+            </h1>
+
+            <p>
+                Front-End Developer creating accessible,
+                responsive, and user-friendly web experiences.
+            </p>
+
+            <a href="#projects" class="btn">
+                View Projects
+            </a>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-heading">
+        <div class="container">
+
+            <h2 id="about-heading">About Me</h2>
+
+            <article class="card">
+                <p>
+                    I am a passionate web developer focused on
+                    building accessible, SEO-friendly, and
+                    high-performance websites using modern web
+                    technologies.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+
+            <h2 id="projects-heading">Projects</h2>
+
+            <div class="card-grid">
+
+                <article class="card">
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        Responsive portfolio built with
+                        semantic HTML5 and accessibility best practices.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>To-Do Application</h3>
+                    <p>
+                        Task management app using localStorage,
+                        CRUD operations, and filtering.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>E-Commerce UI</h3>
+                    <p>
+                        Modern shopping interface with responsive layouts.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" aria-labelledby="skills-heading">
+        <div class="container">
+
+            <h2 id="skills-heading">Skills</h2>
+
+            <div class="skills">
+                <span class="skill">HTML5</span>
+                <span class="skill">CSS3</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">Accessibility</span>
+                <span class="skill">SEO</span>
+                <span class="skill">Responsive Design</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+
+            <h2 id="contact-heading">Contact Me</h2>
+
+            <form
+                action="#"
+                method="post"
+                aria-label="Contact Form">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        required
+                        autocomplete="name"
+                        aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                        autocomplete="email"
+                        aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        required
+                        aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        required
+                        aria-required="true"></textarea>
+                </div>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+<footer role="contentinfo">
+    <p>
+        © 2026 Your Name. All Rights Reserved.
+    </p>
+</footer>
+
+</body>
+</html>
